@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Color</title>
+    <style>
+        body {
+            margin: 0;
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            gap: 15px;
+            font-family: monospace;
+            background: #2c3e50;
+        }
+        span {
+            background: #fff;
+            padding: 6px 14px;
+            border-radius: 6px;
+            font-size: 1.5rem;
+        }
+        button {
+            padding: 10px 20px;
+            font-size: 1rem;
+            cursor: pointer;
+            border: none;
+            border-radius: 6px;
+            background: #111;
+            color: #fff;
+        }
+    </style>
+</head>
+<body>
+    <span id="hex">#2C3E50</span>
+    <button onclick="document.body.style.background = hex.textContent = '#' + Math.floor(Math.random()*16777215).toString(16).padStart(6,'0').toUpperCase()">Цвет</button>
+</body>
+</html>
